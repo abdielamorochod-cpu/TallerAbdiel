@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Minimalista</title>
+    <link rel="stylesheet" href="css/calculadora.css">
+</head>
+<body>
+
+    <div class="calc-card">
+        <div class="calc-header">
+            <span>Calculadora</span>
+        </div>
+        
+        <input type="text" id="display" readonly placeholder="0">
+
+        <div class="calc-grid">
+            <button class="btn-util" onclick="clearDisplay()">C</button>
+            <button class="btn-util" onclick="deleteLast()">DEL</button>
+            <button class="btn-op" onclick="appendOp('/')">÷</button>
+            <button class="btn-op" onclick="appendOp('*')">×</button>
+
+            <button onclick="appendNum('7')">7</button>
+            <button onclick="appendNum('8')">8</button>
+            <button onclick="appendNum('9')">9</button>
+            <button class="btn-op" onclick="appendOp('-')">-</button>
+
+            <button onclick="appendNum('4')">4</button>
+            <button onclick="appendNum('5')">5</button>
+            <button onclick="appendNum('6')">6</button>
+            <button class="btn-op" onclick="appendOp('+')">+</button>
+
+            <button onclick="appendNum('1')">1</button>
+            <button onclick="appendNum('2')">2</button>
+            <button onclick="appendNum('3')">3</button>
+            <button class="btn-equal" onclick="calculate()">=</button>
+
+            <button onclick="appendNum('0')" style="grid-column: span 2;">0</button>
+            <button onclick="appendNum('.')">.</button>
+        </div>
+    </div>
+
+    <script src="js/calculadora.js"></script>
+</body>
+</html>

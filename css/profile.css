@@ -1,0 +1,96 @@
+:root {
+    --azul-claro: #4c72aa;
+    --texto: #334155;
+    --texto-light: #64748b;
+    --blanco: #ffffff;
+    --bg-inner: #f8fafc;
+}
+
+body {
+    background-color: var(--blanco); /* Fondo blanco para que combine con el iframe */
+    color: var(--texto);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    animation: fadeIn 0.8s ease; /* Efecto suave al cargar */
+}
+
+/* Contenedor de la Foto */
+.avatar-container {
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    position: relative;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(56, 189, 248, 0.15);
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    color: var(--texto);
+}
+
+.tagline {
+    color: var(--azul-claro);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+.info-group {
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.info-group h3 {
+    font-size: 1.1rem;
+    border-left: 4px solid var(--azul-claro);
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+
+.info-group p {
+    color: var(--texto-light);
+    line-height: 1.6;
+}
+
+/* Lista de Hobbies Minimalista */
+.hobbies-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.hobbies-list li {
+    background: var(--bg-inner);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: var(--texto);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

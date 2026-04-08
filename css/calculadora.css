@@ -1,0 +1,93 @@
+:root {
+    --azul-claro: #38bdf8;
+    --azul-soft: #e0f2fe;
+    --texto: #334155;
+    --blanco: #ffffff;
+    --borde: #e2e8f0;
+}
+
+body {
+    background-color: var(--blanco);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calc-card {
+    background: var(--blanco);
+    width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid var(--borde);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.calc-header {
+    font-size: 0.8rem;
+    color: var(--azul-claro);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    border: none;
+    background: #f8fafc;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: right;
+    padding: 0 15px;
+    font-size: 1.5rem;
+    color: var(--texto);
+    outline: none;
+}
+
+.calc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background: var(--azul-soft);
+    color: var(--texto);
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover {
+    background: #bae6fd;
+    transform: scale(1.02);
+}
+
+.btn-op {
+    background: var(--azul-claro);
+    color: white;
+}
+
+.btn-op:hover {
+    background: #0ea5e9;
+}
+
+.btn-equal {
+    grid-row: span 2;
+    height: 110px;
+    background: var(--texto);
+    color: white;
+}
+
+.btn-util {
+    background: #f1f5f9;
+    color: #ef4444; /* Color rojo para borrar */
+}
